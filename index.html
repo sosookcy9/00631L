@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>0050 vs 0050正二：2026 今年以來走勢比較</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&display=swap">
+<style>
+:root{
+  --bg:#F3F6FA; --card:#FFFFFF; --ink:#13203A; --muted:#5B6882; --line:#DCE3EE;
+  --c50:#1F9D78; --c2x:#3F6FE8; --good:#1B7F5C;
+  color-scheme: light;
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0E1524; --card:#17203A; --ink:#EEF2FA; --muted:#9AA7C2; --line:#2A3556;
+    --c50:#47D1A5; --c2x:#7FA0FF; --good:#4FC79C; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0E1524; --card:#17203A; --ink:#EEF2FA; --muted:#9AA7C2; --line:#2A3556;
+  --c50:#47D1A5; --c2x:#7FA0FF; --good:#4FC79C; color-scheme: dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);
+  font-family:"Noto Sans TC","PingFang TC","Microsoft JhengHei",system-ui,sans-serif;
+  line-height:1.65;-webkit-text-size-adjust:100%}
+main{max-width:640px;margin:0 auto;padding:28px 16px 48px}
+h1{font-size:clamp(25px,7vw,34px);line-height:1.25;font-weight:900;margin:0 0 12px}
+.lead{font-size:16.5px;color:var(--muted);margin:0 0 22px}
+.lead b{color:var(--ink)}
+section{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px 14px;margin:0 0 16px}
+h2{font-size:18px;font-weight:700;margin:0 0 4px;padding:0 4px}
+.sub{font-size:13.5px;color:var(--muted);margin:0 0 10px;padding:0 4px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14px;margin:0 4px 6px}
+.legend i{display:inline-block;width:18px;height:4px;border-radius:2px;margin-right:6px;vertical-align:middle}
+svg{display:block;width:100%;height:auto}
+svg text{font-family:inherit}
+.key{display:flex;align-items:baseline;gap:10px;margin:8px 4px 0;font-size:15px}
+.key strong{font-size:26px;font-weight:900;color:var(--good);font-variant-numeric:tabular-nums}
+ul{padding-left:22px;margin:8px 4px 0;font-size:15px}
+li{margin:6px 0}
+.note{font-size:12.5px;color:var(--muted);margin:8px 4px 0}
+footer{font-size:12.5px;color:var(--muted);margin-top:20px}
+footer p{margin:6px 0}
+</style>
+</head>
+<body>
+<main>
+  <h1>0050 vs 0050 正二：今年走勢比較，到 11 月底正二只多賺約 3 個百分點</h1>
+  <p class="lead">正二（00631L）今年累計約 <b>+54.0%</b>，0050（臺灣 50 指數含息）約 <b>+50.9%</b>。正二十月底一度大幅領先，11 月大跌後差距幾乎消失。</p>
+
+  <section>
+    <h2>今年以來報酬走勢</h2>
+    <p class="sub">從年初 0% 起算，線越高賺越多</p>
+    <div class="legend">
+      <span><i style="background:var(--c2x)"></i>0050 正二（00631L）</span>
+      <span><i style="background:var(--c50)"></i>0050（指數含息）</span>
+    </div>
+    <svg id="ch" viewBox="0 0 400 300" role="img" aria-label="0050 與 00631L 今年以來報酬走勢圖"></svg>
+    <p class="note">走勢形狀為依公開圖表描繪的示意線，並校正到查得的資料點（10/27 與 11 月底），非逐日精確資料。</p>
+  </section>
+
+  <section>
+    <h2>加上耗損，正二贏多少？</h2>
+    <p class="sub">正二的 +54.0% 是實際淨值表現，費用、轉倉成本與波動耗損都已扣在裡面。</p>
+    <div class="key"><strong>+3.1</strong><span>個百分點，是正二實際贏過 0050 的幅度（54.0 − 50.9）</span></div>
+    <ul>
+      <li>把 0050 的 50.9% 直接乘 2 是 101.7%，實際只有 54.0%，差了約 <b>47.7 個百分點</b>。</li>
+      <li>正二追求的是「每天」兩倍，不是「整年」兩倍，行情震盪時會產生波動耗損。</li>
+      <li>10 月底（10/27）正二 +115.8%、0050 +65.8%，領先 50 個百分點；11 月台股單月跌逾 9%，領先幅度縮到 3 個百分點。</li>
+    </ul>
+  </section>
+
+  <footer>
+    <p>資料來源：MoneyDJ（00631L，資料日 2026/11/27）、自由財經與 Newtalk 報導（臺灣 50 指數含息，至 11/30）、finlab 回測（10/27）。</p>
+    <p>兩檔資料日期差一個交易日；0050 為指數含息報酬，實際 ETF 還會再扣約 0.3% 內扣費用。</p>
+    <p>本頁僅整理公開資料，不構成投資建議。00631L 為槓桿型商品，發行人表示不適合長期持有。</p>
+  </footer>
+</main>
+<script>
+(function(){
+var B=[[183,0],[250,5],[330,10],[370,13],[430,22],[470,33],[490,15],[520,7],[535,18],[585,23],[600,12],[640,8],[670,5],[680,15],[700,25],[740,35],[770,42],[800,48],[830,62],[860,57],[870,70],[895,81],[945,74],[980,62],[1000,79],[1030,89],[1050,101],[1072,117],[1090,105],[1103,86],[1130,83],[1185,127],[1200,120],[1222,93],[1252,118],[1290,104],[1325,97],[1345,103],[1357,76],[1375,88],[1400,92],[1420,67],[1438,55],[1452,85],[1470,77],[1500,89],[1530,100],[1570,86],[1620,96],[1655,104],[1670,94],[1695,107],[1750,92],[1790,111],[1830,109],[1865,129],[1880,129],[1900,122],[1925,103],[1955,97],[1995,102],[2025,86],[2040,70],[2060,44],[2090,78],[2105,75],[2115,54],[2140,47],[2155,16],[2175,48],[2195,39],[2210,52],[2220,55]];
+var G=[[183,0],[330,5],[400,2],[450,15],[490,13],[540,10],[590,8],[640,7],[670,4],[690,6],[710,12],[745,17],[790,22],[820,27],[850,31],[870,33],[895,39],[950,37],[1000,42],[1040,49],[1075,53],[1100,43],[1140,47],[1195,58],[1225,49],[1250,54],[1285,53],[1330,50],[1355,44],[1380,48],[1420,39],[1432,33],[1450,44],[1480,47],[1520,49],[1560,52],[1590,48],[1640,53],[1700,56],[1750,53],[1790,60],[1830,59],[1870,65],[1900,62],[1930,55],[1980,54],[2030,44],[2060,33],[2090,46],[2115,43],[2130,36],[2150,23],[2165,21],[2190,31],[2220,39]];
+var X0=183,X1=2220,XA=1994;
+function interp(a,x){for(var i=1;i<a.length;i++){if(x<=a[i][0]){var p=a[i-1],q=a[i];return p[1]+(q[1]-p[1])*(x-p[0])/(q[0]-p[0]);}}return a[a.length-1][1];}
+function fit(a,t1,t2){var k1=t1/interp(a,XA),k2=t2/a[a.length-1][1];
+  return a.map(function(p){var k=p[0]<=XA?k1:k1+(k2-k1)*(p[0]-XA)/(X1-XA);return [p[0],p[1]*k];});}
+var S2=fit(B,115.8,54.0),S5=fit(G,65.8,50.9);
+var W=400,H=300,ml=34,mr=48,mt=12,mb=28,pw=W-ml-mr,ph=H-mt-mb,VM=140;
+function X(x){return ml+(x-X0)/(X1-X0)*pw;}
+function Y(v){return mt+(1-v/VM)*ph;}
+function path(a){return a.map(function(p,i){return (i?'L':'M')+X(p[0]).toFixed(1)+' '+Y(p[1]).toFixed(1);}).join('');}
+var s='';
+for(var v=0;v<=VM;v+=20){
+  s+='<line x1="'+ml+'" x2="'+(W-mr)+'" y1="'+Y(v)+'" y2="'+Y(v)+'" stroke="var(--line)" stroke-width="'+(v===0?1.4:0.7)+'"/>';
+  s+='<text x="'+(ml-5)+'" y="'+(Y(v)+4)+'" text-anchor="end" font-size="10.5" fill="var(--muted)">'+v+'%</text>';
+}
+var M=[['3月',470],['4月',678],['5月',866],['6月',1054],['7月',1252],['8月',1457],['9月',1655],['10月',1843],['11月',2023]];
+M.forEach(function(m){s+='<text x="'+X(m[1])+'" y="'+(H-9)+'" text-anchor="middle" font-size="10.5" fill="var(--muted)">'+m[0]+'</text>';});
+s+='<path d="'+path(S5)+'" fill="none" stroke="var(--c50)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>';
+s+='<path d="'+path(S2)+'" fill="none" stroke="var(--c2x)" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>';
+var ex=X(X1);
+s+='<circle cx="'+ex+'" cy="'+Y(54.0)+'" r="3" fill="var(--c2x)"/><circle cx="'+ex+'" cy="'+Y(50.9)+'" r="3" fill="var(--c50)"/>';
+s+='<text x="'+(ex+6)+'" y="'+(Y(54.0)-2)+'" font-size="11.5" font-weight="700" fill="var(--c2x)">+54.0%</text>';
+s+='<text x="'+(ex+6)+'" y="'+(Y(50.9)+12)+'" font-size="11.5" font-weight="700" fill="var(--c50)">+50.9%</text>';
+document.getElementById('ch').innerHTML=s;
+})();
+</script>
+</body>
+</html>
